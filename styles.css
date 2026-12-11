@@ -1,0 +1,26 @@
+:root { --bg:#090A0F; --card:#161824; --line:#ffffff1a; --text:#fff; --muted:#A3A6B8; --cyan:#00F0FF; --ruby:#FF0055; --purple:#B500FF; --gold:#FFD700; }
+* { box-sizing: border-box; }
+html, body { margin: 0; background: var(--bg); color: var(--text); font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.6; }
+a { color: var(--cyan); }
+.nav { display: flex; justify-content: space-between; align-items: center; padding: 16px 24px; border-bottom: 1px solid var(--line); position: sticky; top: 0; background: #090A0Fee; backdrop-filter: blur(8px); }
+.nav nav a { margin-left: 20px; color: var(--muted); text-decoration: none; font-weight: 700; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 800; font-size: 20px; }
+.brand img { border-radius: 8px; }
+.doc { max-width: 760px; margin: 0 auto; padding: 40px 24px 80px; }
+.doc h1 { font-size: 36px; line-height: 1.2; }
+.doc h2 { margin-top: 36px; font-size: 22px; }
+.doc h3 { margin-top: 24px; font-size: 17px; }
+.doc p, .doc li { color: #d4d6e2; }
+.foot { text-align: center; color: var(--muted); padding: 32px 16px; border-top: 1px solid var(--line); font-size: 14px; }
+.foot a { color: var(--muted); }
+.hero { text-align: center; padding: 72px 24px 48px; background: radial-gradient(ellipse at top, #2D1B4E 0%, var(--bg) 65%); }
+.hero img.logo { width: 128px; height: 128px; border-radius: 28px; box-shadow: 0 0 60px #00F0FF44; }
+.hero h1 { font-size: 48px; margin: 24px 0 8px; letter-spacing: 1px; }
+.hero p { color: var(--muted); font-size: 20px; margin: 0 auto 32px; max-width: 560px; }
+.cta { display: inline-block; background: linear-gradient(#00F0FF, #0088B0); color: #000; font-weight: 800; padding: 16px 32px; border-radius: 20px; text-decoration: none; font-size: 18px; }
+.features { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; max-width: 980px; margin: 0 auto; padding: 24px; }
+.feature { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 24px; }
+.feature h3 { margin: 0 0 6px; }
+.feature p { margin: 0; color: var(--muted); }
+.banner { max-width: 980px; margin: 24px auto; padding: 0 24px; }
+.banner img { width: 100%; border-radius: 20px; }
